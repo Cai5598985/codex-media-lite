@@ -1,0 +1,7 @@
+interface:
+  display_name: "Codex Media Lite"
+  short_description: "本地转写音视频，限制整批截图数量，分页阅读字幕并按需核对画面"
+  default_prompt: "用 $local-media-reader 理解这个本地音视频，按时间整理重点，并核对有用的画面。"
+
+policy:
+  allow_implicit_invocation: true
